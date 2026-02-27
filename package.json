@@ -1,0 +1,31 @@
+{
+  "name": "medicine_doanmon",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "medicine",
+    "PTPM"
+  ],
+  "homepage": "https://github.com/Lucas00004/MedicineStore_Manage#readme",
+  "bugs": {
+    "url": "https://github.com/Lucas00004/MedicineStore_Manage/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lucas00004/MedicineStore_Manage.git"
+  },
+  "license": "ISC",
+  "author": "Lucas",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
